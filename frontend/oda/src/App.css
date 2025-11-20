@@ -1,0 +1,37 @@
+
+.title {
+
+  color: black;
+  font-size: 50px;
+  text-align: center;
+  padding-top: 100px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.subtitle {
+
+  color: black;
+  font-size: 20px;
+  text-align: center;
+  padding-top: 60px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 20px;
+}
+
+
+@media screen and (max-width: 600px) {
+  
+  .grid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+}
